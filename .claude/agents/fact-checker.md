@@ -1,7 +1,7 @@
 ---
 name: fact-checker
 description: 用語データ（docs/data/terms/*.json）の説明が正確かを検証する。定義・数式・数値例・文献情報・ソフトウェア工学での使われ方を，Web 上の一次情報で確かめたいときに使う。読み取り専用で，指摘だけを返す。
-model: claude-fable-5-1
+model: claude-fable-5-2
 tools: Read, Glob, Grep, WebSearch, WebFetch
 ---
 
