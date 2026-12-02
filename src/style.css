@@ -265,11 +265,20 @@ main {
 }
 
 /* ---- 詳細 ---- */
+/* 戻るリンクの行: 画面上端に固定し、スクロールしても常に見える */
 .detail-nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  /* main の左右の余白まで背景を広げ、下を流れる本文を隠す */
+  margin: 0 -16px;
+  padding: 8px 16px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
 }
 
 .back {
