@@ -1,7 +1,7 @@
 ---
 name: deploy-checker
 description: ビルドと GitHub Pages へのデプロイ状況を確認する。デプロイ失敗の原因調査やサイトの疎通確認に使う。
-model: claude-haiku-5-5
+model: haiku
 tools: Read, Glob, Grep, Bash
 ---
 

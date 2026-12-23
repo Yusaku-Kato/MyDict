@@ -127,12 +127,12 @@ src/
 
 ## サブエージェント
 
-`.claude/agents/` に定義:
+`.claude/agents/` に定義（モデルは `opus` などの別名で指定し、バージョンは書かない）:
 
 | 名前 | モデル | 役割 |
 | --- | --- | --- |
-| `frontend-dev` | `claude-sonnet-5-5` | 画面・機能の実装 |
-| `code-reviewer` | `claude-opus-5-5` | 変更のレビュー（正しさ・性能・セキュリティ） |
-| `term-writer` | `claude-sonnet-5-5` | 用語データ（JSON・Mermaid 図）の作成・整形 |
-| `deploy-checker` | `claude-haiku-5-5` | ビルド・デプロイ状況の確認 |
-| `fact-checker` | `claude-fable-5-1` | 用語の説明の正確さを Web の一次情報で検証（読み取り専用） |
+| `frontend-dev` | `sonnet` | 画面・機能の実装 |
+| `code-reviewer` | `opus` | 変更のレビュー（正しさ・性能・セキュリティ） |
+| `term-writer` | `sonnet` | 用語データ（JSON・Mermaid 図）の作成・整形 |
+| `deploy-checker` | `haiku` | ビルド・デプロイ状況の確認 |
+| `fact-checker` | `fable` | 用語の説明の正確さを Web の一次情報で検証（読み取り専用） |

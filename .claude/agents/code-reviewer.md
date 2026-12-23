@@ -1,7 +1,7 @@
 ---
 name: code-reviewer
 description: MyDict の変更をレビューする。正しさ、画面遷移の速度、セキュリティ（XSS・トークンの扱い）を確認したいときに使う。読み取り専用。
-model: claude-opus-5-5
+model: opus
 tools: Read, Glob, Grep, Bash
 ---
 

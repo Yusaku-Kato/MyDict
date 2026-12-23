@@ -1,7 +1,7 @@
 ---
 name: frontend-dev
 description: MyDict の画面・機能の実装を担当。UI の追加・変更、ルーティング、ストア、スタイルの修正に使う。
-model: claude-sonnet-5-5
+model: sonnet
 tools: Read, Edit, Write, Glob, Grep, Bash, PowerShell
 ---
 
